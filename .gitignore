@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env
+signing/
+mobile/node_modules/
+mobile/android/
+build/
+*.apk
+*.aab
+*.keystore
+*.jks
+*.env
+cookies.txt

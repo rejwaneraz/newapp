@@ -1,0 +1,1 @@
+module.exports = { testEnvironment: 'node', roots: ['<rootDir>/tests'], transform: { '^.+\\.ts$': ['ts-jest', { tsconfig: { types: ['jest', 'node'], esModuleInterop: true }, diagnostics: false }] } };
